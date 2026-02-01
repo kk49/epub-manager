@@ -1,0 +1,6 @@
+.idea/
+.venv/
+
+# SECRETS!
+credentials.json
+token.json

@@ -1,0 +1,12 @@
+[project]
+name = "epub-manager"
+version = "0.0.1"
+dependencies = [
+    "google-api-python-client",
+    "google-auth-httplib2",
+    "google-auth-oauthlib",
+]
+authors = [
+    { name = "Krys Kamieniecki", email = "krys@kamieniecki.com" },
+]
+#readme = {file = "README.txt", content-type = "text/markdown"}
